@@ -1,6 +1,6 @@
 # HandleVault · `eventDial`
 
-![HandleVault eventDial Hero Banner](assets/eventdial.svg)
+![HandleVault eventDial Hero Banner](asset/eventdial.svg)
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-b45309?style=for-the-badge&logo=github)](https://handlevault-official.github.io/eventDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e?style=for-the-badge)](LICENSE)
